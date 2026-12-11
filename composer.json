@@ -1,6 +1,7 @@
 {
     "name": "buu-lam/celest",
     "description": "Cascade Templating",
+    "license": "MIT",
     "authors": [
         {
             "name": "Buu-Lam LE",
